@@ -330,7 +330,7 @@
   "site-details": {
     "site-locations": [
       {
-        "geometry": "xx",
+        "geometry": "POLYGON ((-0.085625 51.536162, -0.082455 51.536110, -0.082371 51.538087, -0.085542 51.538139, -0.085625 51.536162))",
         "site-address": {"address-text": "Flat A, 26 Albion Road, Hackney, London",
         "postcode": "N16 9PH"},
         "easting": 532891,

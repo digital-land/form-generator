@@ -5682,11 +5682,6 @@ class OutlineAll(SchemaNode):
     _display = "Outline Planning Permission with All Matters Reserved"
     _description = "Outline planning permission with all matters reserved"
 
-    additional_data = ObjectField(
-        ref="additional-data",
-        display="Additional data",
-        description="Additional information supplied with an application outside the nationally defined fields and modules",
-    )
     submission_details = SchemaNodeField(
         ref="submission-details",
         display="Submission details",
@@ -8371,11 +8366,6 @@ class LdcProspectiveUse(SchemaNode):
     _display = "Lawful development certificate: Proposed use or development"
     _description = "An application for a certificate confirming that a proposed use of buildings or other land, or operations proposed to be carried out in, on, over or under land, would be lawful for planning purposes. "
 
-    additional_data = ObjectField(
-        ref="additional-data",
-        display="Additional data",
-        description="Additional information supplied with an application outside the nationally defined fields and modules",
-    )
     submission_details = SchemaNodeField(
         ref="submission-details",
         display="Submission details",
@@ -9311,18 +9301,6 @@ class ChoCommercialToDwh(SchemaNode):
         display="Additional data",
         description="Additional information supplied with an application outside the nationally defined fields and modules",
     )
-    submission_details = SchemaNodeField(
-        ref="submission-details",
-        display="Submission details",
-        description="Details about the submitted payload, including how it is identified, routed, validated, handled and traced",
-        required=True,
-        schema_node_cls=SubmissionDetails,
-    )
-    additional_data = ObjectField(
-        ref="additional-data",
-        display="Additional data",
-        description="Additional information supplied with an application outside the nationally defined fields and modules",
-    )
     agricultural_tenancy_consent = SchemaNodeField(
         ref="agricultural-tenancy-consent",
         display="Agricultural tenancy consent",
@@ -9408,11 +9386,6 @@ class OutlineSome(SchemaNode):
     _display = "Outline Planning Permission with Some Matters Reserved"
     _description = "Outline planning permission with some matters reserved"
 
-    additional_data = ObjectField(
-        ref="additional-data",
-        display="Additional data",
-        description="Additional information supplied with an application outside the nationally defined fields and modules",
-    )
     submission_details = SchemaNodeField(
         ref="submission-details",
         display="Submission details",
@@ -9805,11 +9778,6 @@ class PaStorey(SchemaNode):
     _display = "Prior approval: Additional storeys"
     _description = "Enlargement of a dwellinghouse by construction of additional storeys"
 
-    additional_data = ObjectField(
-        ref="additional-data",
-        display="Additional data",
-        description="Additional information supplied with an application outside the nationally defined fields and modules",
-    )
     submission_details = SchemaNodeField(
         ref="submission-details",
         display="Submission details",
@@ -12964,11 +12932,6 @@ class PaExtension(SchemaNode):
     _display = "Prior approval: Larger Home Extension"
     _description = "An application for prior approval for a proposed larger single-storey rear extension to a dwellinghouse under permitted development rights. "
 
-    additional_data = ObjectField(
-        ref="additional-data",
-        display="Additional data",
-        description="Additional information supplied with an application outside the nationally defined fields and modules",
-    )
     submission_details = SchemaNodeField(
         ref="submission-details",
         display="Submission details",
@@ -13745,11 +13708,6 @@ class LdcExistingUse(SchemaNode):
     _display = "Lawful development certificate: Existing use or development"
     _description = "An application for a certificate confirming that an existing use of land, operational development or an activity being carried out in breach of a planning condition is lawful for planning purposes "
 
-    additional_data = ObjectField(
-        ref="additional-data",
-        display="Additional data",
-        description="Additional information supplied with an application outside the nationally defined fields and modules",
-    )
     submission_details = SchemaNodeField(
         ref="submission-details",
         display="Submission details",
@@ -14207,18 +14165,6 @@ class ChoAgriToDwh(SchemaNode):
         display="Additional data",
         description="Additional information supplied with an application outside the nationally defined fields and modules",
     )
-    submission_details = SchemaNodeField(
-        ref="submission-details",
-        display="Submission details",
-        description="Details about the submitted payload, including how it is identified, routed, validated, handled and traced",
-        required=True,
-        schema_node_cls=SubmissionDetails,
-    )
-    additional_data = ObjectField(
-        ref="additional-data",
-        display="Additional data",
-        description="Additional information supplied with an application outside the nationally defined fields and modules",
-    )
     cls_q_agri_tenancies = SchemaNodeField(
         ref="cls-q-agri-tenancies",
         display="Class Q agricultural tenancies",
@@ -14608,11 +14554,6 @@ class PaBuildAgriForest(SchemaNode):
         "Prior apporval for building development related to agricultural and forestry buildings"
     )
 
-    additional_data = ObjectField(
-        ref="additional-data",
-        display="Additional data",
-        description="Additional information supplied with an application outside the nationally defined fields and modules",
-    )
     submission_details = SchemaNodeField(
         ref="submission-details",
         display="Submission details",
