@@ -1,0 +1,101 @@
+{
+  "submission-details": {
+    "submission-reference": "tree_1",
+    "application-types": [
+      "consent-under-tpo"
+    ],
+    "specification-profile": "mhclg-core",
+    "submitted-at": "2026-12-09",
+    "created-at": "2026-12-09"
+  },
+  "agent-contact": {
+    "agent-reference": "tree-agent-1",
+    "contact-details": {
+      "email": "treeman@example.com",
+      "phone-numbers": [
+        {
+          "number": "07333333333",
+          "contact-priority": "primary"
+        }
+      ]
+    }
+  },
+  "agent-details": {
+    "agent": {
+      "reference": "tree-agent-1",
+      "person": {
+        "title": "Mr",
+        "first-name": "Tee",
+        "last-name": "Ree",
+        "contact-address": {
+          "address-text": "1 Holly Tree Lane",
+          "postcode": "AA1 1AA"
+        }
+      },
+      "company": "Trees R Us",
+      "user-role": "agent"
+    }
+  },
+  "applicant-contact": {
+    "applicant-reference": "tree-x1",
+    "contact-details": {
+      "email": "tree@example.com",
+      "phone-numbers": [
+        {
+          "number": "+44 7700 900402",
+          "contact-priority": "primary"
+        }
+      ]
+    }
+  },
+  "applicant-details": {
+    "applicants": [
+      {
+        "reference": "tree-x1",
+        "person": {
+          "title": "Mrs",
+          "first-name": "Holly",
+          "last-name": "Tree",
+          "contact-address": {
+            "address-text": "Lemon tree cottage, Bagshot",
+            "postcode": "BA1"
+          }
+        }
+      }
+    ]
+  },
+  "conflict-of-interest": {
+    "conflict-to-declare": false
+  },
+  "declaration": {
+    "person-reference": "Treexx1",
+    "declaration-confirmed": true,
+    "declaration-date": "2026-12-09"
+  },
+  "tpo": {
+    "tpo-reference": [
+      "TREE_A1"
+    ],
+    "tpo-provided-by": "applicant"
+  },
+  "tree-work-details": {
+    "description": "Ash tree to be festooned with Christmas lights",
+    "tree-details": [
+      {
+        "reference": "Ash1",
+        "species": "Ash",
+        "description-of-works": "Festive works",
+        "reason": "Festive cheer",
+        "replanting-description": "Nope"
+      }
+    ]
+  },
+  "trees-additional": {
+    "condition-concerns": false,
+    "causing-subsidence": false,
+    "causing-structural-damage": false
+  },
+  "trees-ownership": {
+    "is-applicant-owner": true
+  }
+}

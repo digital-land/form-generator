@@ -212,6 +212,11 @@ def example_payload(example_ref=None, view_format=None):
     #                         'description': (str)
     examples = {}
     if TEST_DATA_PATH.is_dir():
+        examples["tpo"] = {
+            "path": TEST_DATA_PATH / "tpo_example.json",
+            "title": "TPO",
+            "description": "Example Consent under TPO taken from unittest data.",
+        }
         examples["test_full"] = {
             "path": TEST_DATA_PATH / "application_full.json",
             "title": "Full Application",
