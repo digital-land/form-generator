@@ -79,6 +79,15 @@ docker build -t forms-generator .
 docker run -p 2121:2121 forms-generator
 ```
 
+### Prototype deployment to Heroku
+
+
+* Heroku doesn't use container build but Dockerfile has still been kept in place.
+* lock file needed by Heroku needs to be kept up to date to avoid missing security patches.
+* multiple ways to run gunicorn have been left in place. This needs streamling.
+* .python-version is Heroku thing and there isn't a mechanism to keep this in sync with Pipenv
+
+
 
 ## Licence
 
